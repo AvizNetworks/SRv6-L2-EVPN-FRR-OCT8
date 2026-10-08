@@ -202,6 +202,20 @@ void zebra_srv6_l2evpn_bridge_unresolve(struct interface *ifp)
 {
 }
 
+struct zebra_srv6_evi *zebra_srv6_evi_find_by_bridge(const struct interface *br_if)
+{
+	return NULL;
+}
+
+void zebra_srv6_evi_set_vrf(struct zebra_srv6_evi *evi, vrf_id_t vrf_id)
+{
+}
+
+void zebra_srv6_evi_static_neigh_inject(struct zebra_evpn *zevpn, struct interface *ifp,
+					struct ipaddr *ip, struct ethaddr *mac)
+{
+}
+
 int zebra_srv6_evi_set_service(struct zebra_srv6_evi *evi, enum zevpn_l2_service svc)
 {
 	return 0;
