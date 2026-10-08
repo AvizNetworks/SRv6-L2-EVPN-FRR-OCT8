@@ -115,6 +115,7 @@ zebra_zebra_SOURCES = \
 	zebra/zebra_evpn_mh.c \
 	zebra/zebra_neigh.c \
 	zebra/zserv.c \
+	zebra/zebra_srv6_sid_stats.c \
 	# end
 
 if SRV6_L2EVPN
@@ -211,6 +212,7 @@ nobase_pkginclude_HEADERS += \
 	zebra/zebra_l2_bridge_if.h \
 	zebra/zebra_vxlan_if.h \
 	zebra/zserv.h \
+	zebra/zebra_srv6_sid_stats.h \
 	# end
 
 noinst_HEADERS += \
